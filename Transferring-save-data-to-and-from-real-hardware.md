@@ -6,4 +6,4 @@ I haven't seen an explaination of how this can be achieved on the internet, so I
 * To copy this data onto your PCE, connect the console to hardware that supports internal storage and use Tennokoe Bank to copy it back.
 * To copy this data from PCE to a per-game SD card, use the BRAM manager. Data transferred from Tennokoe Bank will be in backram.bup.
 
-It can be a bit of a hassle, but it's very convenient to be able to manage data on the PCE itself or create backups on your computer.
+It can be a bit of a hassle, but it's very convenient to be able to manage data on the PCE itself or create backups on your computer. 
