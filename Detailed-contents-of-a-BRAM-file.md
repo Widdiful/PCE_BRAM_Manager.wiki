@@ -1,6 +1,6 @@
 For reference, here is a breakdown of what makes up a BRAM file. You can view them in a hex editor and make adjustments as you see fit, or use this to fix any unforseen issues with the manager.
 
-BRAM Bank Header (16 bytes)
+#### BRAM Bank Header (16 bytes)
 
 * Header tag (4 bytes)
   * This will always be "HUBM", I believe. Leave it alone.
@@ -13,7 +13,7 @@ BRAM Bank Header (16 bytes)
 * Zeroes (8 bytes)
   * Blank space, leave it alone.
 
-BRAM Entry Header (16 bytes)
+#### BRAM Entry Header (16 bytes)
 
 * Length of entry in bytes (2 bytes)
   * This includes the 16 bytes of the header. You can use this to find where the start of the next slot will be.
@@ -27,7 +27,7 @@ BRAM Entry Header (16 bytes)
 * File name (10 bytes)
   * The name of the save file. Editing this will make the save unreadable by the game, but it helps identify the data.
 
-BRAM Entry Data
+#### BRAM Entry Data
 
 * This is the save data itself for as long as the length in the header said it would be (minus 16 bytes as it includes the header). Could be fun to mess around with if you're into that. Some games will use one BRAM entry for multiple save slots.
 
